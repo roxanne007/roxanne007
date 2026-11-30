@@ -50,4 +50,4 @@ BSc Computer Science, University of London (Sir John's Scholarship). Before and 
 
 ### 🌏 Off duty
 
-Travelling (riding the Ha Giang Loop in Vietnam is a favourite), skiing, and taking far too many photos. Some of them are in the Gallery on [my portfolio](https://roxannemarybell.com).
+Travelling (33 countries and counting; riding the Ha Giang Loop in Vietnam is a favourite), skiing, and taking far too many photos. Some of them are in the Gallery on [my portfolio](https://roxannemarybell.com).
