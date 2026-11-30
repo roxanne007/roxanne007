@@ -31,8 +31,8 @@
 
 | | Project | What it is |
 |---|---|---|
-| 🥡 | **Food waste marketplace** | A React Native + Firebase marketplace where restaurants sell surplus food at a discount instead of binning it. |
 | 🏠 | **Shared household app** | React Native, Expo, Node.js and Firestore. Keeps a shared house in sync in real time. In private development. |
+| 🏝️ | [**Island Puzzle**](https://github.com/EverBananas/GroupProject) | Team-built 3D puzzle game in Unity and C#: switches, patrolling enemies, a timer and lives. [Play ↗](https://roxannemarybell.com/play/team-game/) |
 | 🎧 | [**Music Turntable**](https://github.com/roxanne007/Music-Turntable) | Dual DJ decks with waveforms, cue points and a crossfader, built in JUCE C++ and ported to the browser. [Try it ↗](https://roxanne007.github.io/Music-Turntable/) |
 | 📈 | [**Algorithmic trading bot**](https://github.com/roxanne007/Trading-bot) | C++ bot that automates trades and back-tests strategies against market data. |
 | ⚖️ | [**FLK Revision Games**](https://github.com/roxanne007/flk-revision-games) | Two browser games I built to help a friend revise for the SQE1 law exam: a 74-question quiz with a timed mock-exam mode, and a kitchen-rush game. [Play ↗](https://roxanne007.github.io/flk-revision-games/) |
