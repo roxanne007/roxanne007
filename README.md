@@ -33,7 +33,7 @@
 |---|---|---|
 | 🥐 | **Last Bite** | React + TypeScript marketplace where Sydney cafés sell surplus food at half price or less: QR pickup codes, a live venue dashboard and 24 tests. [Try it ↗](https://roxannemarybell.com/last-bite/) |
 | 🏮 | **Little Lantern** | Concept website for a local café: live opening hours, a filterable menu and online table booking. Lighthouse 100. [See it ↗](https://roxannemarybell.com/little-lantern/) |
-| 🏠 | **Shared household app** | React Native, Expo, Node.js and Firestore. Keeps a shared house in sync in real time. In private development. |
+| 🔒 | **Mobile app (launching soon)** | React Native, Expo, Node.js and Firebase. In private development, details once it launches. |
 | 🏝️ | [**Island Puzzle**](https://github.com/EverBananas/GroupProject) | Team-built 3D puzzle game in Unity and C#: switches, patrolling enemies, a timer and lives. [Play ↗](https://roxannemarybell.com/play/team-game/) |
 | 🎧 | [**Music Turntable**](https://github.com/roxanne007/Music-Turntable) | Dual DJ decks with waveforms, cue points and a crossfader, built in JUCE C++ and ported to the browser. [Try it ↗](https://roxanne007.github.io/Music-Turntable/) |
 | 📈 | [**Algorithmic trading bot**](https://github.com/roxanne007/Trading-bot) | C++ bot that automates trades and back-tests strategies against market data. |
